@@ -1,0 +1,6 @@
+jupyterlab
+matplotlib
+numpy
+pillow
+scikit-learn
+tensorflow>=2.16,<3
